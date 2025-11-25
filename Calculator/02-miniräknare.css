@@ -1,0 +1,77 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #fff5f8;
+  font-family: Arial, sans-serif;
+}
+
+.calculator {
+  display: grid;
+  grid-template-columns: repeat(4, 80px); /* 4 kolumner */
+  gap: 12px;
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+  grid-column: span 4;
+  text-align: center;
+  color: #d46a92;
+  margin-bottom: 10px;
+}
+
+#display {
+  grid-column: span 4;
+  min-height: 50px;
+  padding: 10px;
+  background-color: #ffffff;
+  border: 2px solid #f3c6d3;
+  border-radius: 10px;
+  text-align: right;
+  font-size: 1.4rem;
+  color: #333;
+}
+
+/* Knappar */
+button {
+  width: 80px;
+  height: 80px;
+  border: none;
+  border-radius: 50%;
+  background-color: #f9dbe6;
+  color: #333;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  background-color: #f3c6d3;
+  transform: scale(1.1);
+}
+
+/* Extra stil för = och Reset */
+button.equal {
+  grid-column: span 2; /* gör "=" bredare */
+  background-color: #d46a92;
+  color: #fff;
+}
+
+button.equal:hover {
+  background-color: #b84d75;
+}
+
+button.reset {
+  grid-column: span 2; /* gör Reset bredare */
+  background-color: #d46a92;
+  color: #fff;
+}
+
+button.reset:hover {
+  background-color: #b84d75;
+}

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <title>Miniräknare</title>
+  
+  <link rel="stylesheet" href="02-miniräknare.css">
+</head>
+<body>
+  <div class="calculator">
+    <h2>Miniräknare</h2>
+    <div id="display"></div>
+
+    <button onclick="laggTill('7')">7</button>
+    <button onclick="laggTill('8')">8</button>
+    <button onclick="laggTill('9')">9</button>
+    <button onclick="laggTill('/')">/</button>
+
+    <button onclick="laggTill('4')">4</button>
+    <button onclick="laggTill('5')">5</button>
+    <button onclick="laggTill('6')">6</button>
+    <button onclick="laggTill('*')">*</button>
+
+    <button onclick="laggTill('1')">1</button>
+    <button onclick="laggTill('2')">2</button>
+    <button onclick="laggTill('3')">3</button>
+    <button onclick="laggTill('-')">-</button>
+
+    <button onclick="laggTill('0')">0</button>
+    <button class="equal" onclick="calculate()">=</button>
+    <button onclick="laggTill('+')">+</button>
+    <button class="reset" onclick="reset()">Reset</button>
+  </div>
+
+
+  <script src = "02-miniräknare.js"> </script>
+</body>
+</html>
